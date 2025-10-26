@@ -1,16 +1,16 @@
-## Hi there 👋
+## Full-stack developer & DevOps engineer
 
-<!--
-**jruot/jruot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building reliable cloud systems and exploring how AI automation reshapes development.
 
-Here are some ideas to get you started:
+More about my work and tools → https://jruot.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚙️ Core Stack
+
+- Programming: TypeScript · Node.js · React · Next.js · Go · Python · C++ · Bash
+- Cloud & Infrastructure: Kubernetes · Docker · Terraform · Helm · Ansible · GCP · AWS · Linux
+- Data & Monitoring: MongoDB · PostgreSQL · Prometheus · Grafana
+- Web Development: React, Node.js, Next.js, Express.js
+
+🎓 M.Eng in Modern Software and Computing Solutions
+
+[LinkedIn](https://www.linkedin.com/in/joonasruotsalainen)
